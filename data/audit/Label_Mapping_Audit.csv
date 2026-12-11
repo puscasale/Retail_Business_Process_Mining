@@ -1,0 +1,300 @@
+﻿Attribute,Original Label,Standardized Label,Event Count
+Order Status,Με αντικαταβολή,Cash on Delivery,10893
+Order Status,Παραδόθηκε στην Courier,Handed Over to Courier,7407
+Order Status,Πληρωμένη,Paid,3189
+Order Status,Εκκρεμής,Pending,1610
+Order Status,Ακυρωμένη,Cancelled,358
+Order Status,Ολοκληρωμένη,Completed,179
+Order Status,Κατάσταση #0,Status #0,139
+Order Status,Προς τροποποίηση/επεξεργασία,Awaiting Modification/Processing,31
+Order Status,Σε επεξεργασία,Processing,17
+Order Status,Επιστροφή,Returned,6
+Order Status,Αποτυχημένη,Failed,5
+Order Status,Canceled Reversal,Cancelled Reversal,1
+Payment Method,"Αντικαταβολή - 2,00€",Cash on Delivery,15669
+Payment Method,Πιστωτική / Χρεωστική Κάρτα (Ασφαλής Διαχείριση μέσω Eurobank),Credit/Debit Card,2995
+Payment Method,Πιστωτική / Χρεωστική Κάρτα,Credit/Debit Card,1231
+Payment Method,PayPal,PayPal,876
+Payment Method,Cash On Delivery,Cash on Delivery,864
+Payment Method,Πληρωμή με Klarna,Klarna,711
+Payment Method,Credit or Debit Card (Processed securely by Eurobank),Credit/Debit Card,423
+Payment Method,Πληρωμή στο κατάστημα,Cash On Pickup,381
+Payment Method,Τραπεζική Κατάθεση,Bank Transfer,324
+Payment Method,Τραπεζική Κατάθεση (ΤΡΑΠΕΖΑ ΠΕΙΡΑΙΩΣ),Bank Transfer,94
+Payment Method,Τραπεζική Κατάθεση (ALPHA BANK),Bank Transfer,58
+Payment Method,Τραπεζική Κατάθεση (ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ),Bank Transfer,49
+Payment Method,Pay with Klarna,Klarna,42
+Payment Method,Τραπεζική Κατάθεση (EUROBANK),Bank Transfer,31
+Payment Method,Τραπεζική Κατάθεση (ΤΡΑΠΕΖΑ ΠΕΙΡΑΙΩΣ) (ΤΡΑΠΕΖΑ ΠΕΙΡΑΙΩΣ),Bank Transfer,16
+Payment Method,Cash On Pickup,Cash On Pickup,13
+Payment Method,Bank Transfer,Bank Transfer,12
+Payment Method,Τραπεζική Κατάθεση (ALPHA BANK) (ALPHA BANK),Bank Transfer,11
+Payment Method,Αντικαταβολή,Cash on Delivery,6
+Payment Method,Τραπεζική Κατάθεση (EUROBANK) (EUROBANK),Bank Transfer,4
+Payment Method,Bank Transfer (ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ) (ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ),Bank Transfer,4
+Payment Method,Bank Transfer (ALPHA BANK) (ALPHA BANK),Bank Transfer,4
+Payment Method,Δωρεάν Αγορά,Free Checkout,3
+Payment Method,Bank Transfer (ALPHA BANK),Bank Transfer,3
+Payment Method,Bank Transfer (ΕΘΝΙΚΗ ΤΡΑΠΕΖΑ),Bank Transfer,3
+Payment Method,Bank Transfer (EUROBANK),Bank Transfer,3
+Payment Method,Τραπεζική Κατάθεση(ALPHA BANK),Bank Transfer,3
+Payment Method,Free Checkout,Free Checkout,2
+Shipping Method,Greece  (Βάρος: 0.00kg),Greece,2426
+Shipping Method,Greece  (Βάρος: 1.00kg),Greece,2111
+Shipping Method,Greece  (Βάρος: 2.00kg),Greece,1629
+Shipping Method,Greece  (Βάρος: 0.50kg),Greece,1522
+Shipping Method,Greece  (Βάρος: 1.50kg),Greece,1381
+Shipping Method,Greece  (Βάρος: 3.00kg),Greece,1239
+Shipping Method,"<span style=""color: #44d62c;font-weight: 600"">BOX NOW Lockers</span> | Γρήγορη παράδοση, 24/7",BOX NOW Lockers,1201
+Shipping Method,Έξοδα Αποστολής,Shipping Charges,1162
+Shipping Method,Greece  (Βάρος: 2.50kg),Greece,873
+Shipping Method,Παραλαβή από το κατάστημα (Ξάνθη),Pickup From Store,667
+Shipping Method,Greece  (Βάρος: 3.50kg),Greece,597
+Shipping Method,ΑCS Courier  (Βάρος: 1.00kg),ACS Courier,415
+Shipping Method,Ελλάδα  (Βάρος: 3.00kg),Greece,365
+Shipping Method,Ελλάδα  (Βάρος: 1.00kg),Greece,337
+Shipping Method,Greece  (Βάρος: 0.20kg),Greece,335
+Shipping Method,Greece  (Βάρος: 0.30kg),Greece,323
+Shipping Method,ΑCS Courier  (Βάρος: 2.00kg),ACS Courier,313
+Shipping Method,Ελλάδα  (Βάρος: 0.50kg),Greece,299
+Shipping Method,Greece  (Weight: 0.00kg),Greece,261
+Shipping Method,Greece  (Weight: 1.00kg),Greece,231
+Shipping Method,Ελλάδα  (Βάρος: 2.00kg),Greece,228
+Shipping Method,EΛΤΑ Courier  (Βάρος: 1.00kg),ELTA Courier,202
+Shipping Method,Greece  (Βάρος: 0.10kg),Greece,200
+Shipping Method,ΑCS Courier  (Βάρος: 1.50kg),ACS Courier,188
+Shipping Method,Ελλάδα  (Βάρος: 2.50kg),Greece,187
+Shipping Method,Greece  (Βάρος: 0.80kg),Greece,186
+Shipping Method,Greece  (Βάρος: 0.60kg),Greece,184
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.00kg),ELTA Courier,182
+Shipping Method,Greece  (Βάρος: 4.00kg),Greece,179
+Shipping Method,Greece  (Weight: 1.50kg),Greece,168
+Shipping Method,Greece  (Weight: 2.00kg),Greece,165
+Shipping Method,ΑCS Courier  (Βάρος: 0.00kg),ACS Courier,156
+Shipping Method,Greece  (Weight: 0.50kg),Greece,148
+Shipping Method,ΑCS Courier  (Βάρος: 2.50kg),ACS Courier,141
+Shipping Method,Ελλάδα  (Βάρος: 1.50kg),Greece,139
+Shipping Method,Δωρεάν Αποστολή,Free Shipping,137
+Shipping Method,ΑCS Courier  (Βάρος: 3.00kg),ACS Courier,110
+Shipping Method,Greece  (Weight: 2.50kg),Greece,107
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.00kg),ELTA Courier,105
+Shipping Method,Greece  (Weight: 3.00kg),Greece,101
+Shipping Method,ΑCS Courier  (Βάρος: 0.50kg),ACS Courier,101
+Shipping Method,Greece  (Βάρος: 0.40kg),Greece,97
+Shipping Method,Ελλάδα  (Βάρος: 3.50kg),Greece,94
+Shipping Method,Greece  (Βάρος: 1.20kg),Greece,89
+Shipping Method,EΛΤΑ Courier  (Βάρος: 1.50kg),ELTA Courier,85
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.50kg),ELTA Courier,84
+Shipping Method,Greece  (Βάρος: 4.50kg),Greece,79
+Shipping Method,Greece  (Βάρος: 0.70kg),Greece,72
+Shipping Method,Greece  (Βάρος: 5.00kg),Greece,71
+Shipping Method,Greece  (Βάρος: 6.00kg),Greece,70
+Shipping Method,Ελλάδα  (Βάρος: 0.20kg),Greece,67
+Shipping Method,Ελλάδα  (Βάρος: 0.00kg),Greece,65
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.50kg),ELTA Courier,56
+Shipping Method,Ελλάδα  (Βάρος: 0.30kg),Greece,54
+Shipping Method,Greece  (Βάρος: 7.00kg),Greece,52
+Shipping Method,Greece  (Βάρος: 1.30kg),Greece,45
+Shipping Method,ΑCS Courier  (Βάρος: 0.20kg),ACS Courier,40
+Shipping Method,Ελλάδα  (Βάρος: 4.00kg),Greece,39
+Shipping Method,ΑCS Courier  (Βάρος: 3.50kg),ACS Courier,38
+Shipping Method,Greece  (Βάρος: 0.05kg),Greece,36
+Shipping Method,Pickup From Store,Pickup From Store,35
+Shipping Method,Greece  (Βάρος: 2.30kg),Greece,34
+Shipping Method,Greece  (Weight: 3.50kg),Greece,33
+Shipping Method,Ελλάδα  (Βάρος: 5.00kg),Greece,30
+Shipping Method,Greece  (Βάρος: 1.10kg),Greece,30
+Shipping Method,EΛΤΑ Courier  (Βάρος: 3.00kg),ELTA Courier,28
+Shipping Method,Greece  (Βάρος: 1.60kg),Greece,27
+Shipping Method,Greece  (Βάρος: 6.50kg),Greece,26
+Shipping Method,Greece  (Weight: 0.20kg),Greece,26
+Shipping Method,ΑCS Courier  (Βάρος: 4.00kg),ACS Courier,26
+Shipping Method,Greece  (Βάρος: 2.20kg),Greece,25
+Shipping Method,Ελλάδα  (Βάρος: 0.60kg),Greece,25
+Shipping Method,Ελλάδα  (Βάρος: 7.00kg),Greece,25
+Shipping Method,Greece  (Βάρος: 0.90kg),Greece,24
+Shipping Method,"<span style=""color: #44d62c;font-weight: 600"">BOX NOW Lockers</span> | Fast delivery, 24/7",BOX NOW Lockers,23
+Shipping Method,Greece  (Weight: 6.00kg),Greece,23
+Shipping Method,Greece  (Βάρος: 9.00kg),Greece,23
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.20kg),ELTA Courier,21
+Shipping Method,Greece  (Βάρος: 2.10kg),Greece,20
+Shipping Method,Greece  (Weight: 0.30kg),Greece,20
+Shipping Method,Greece  (Βάρος: 1.40kg),Greece,18
+Shipping Method,Ελλάδα  (Βάρος: 6.00kg),Greece,18
+Shipping Method,Greece  (Βάρος: 1.80kg),Greece,18
+Shipping Method,Ελλάδα  (Βάρος: 1.20kg),Greece,18
+Shipping Method,Greece  (Βάρος: 10.00kg),Greece,18
+Shipping Method,Ελλάδα  (Βάρος: 1.10kg),Greece,18
+Shipping Method,Greece  (Βάρος: 8.00kg),Greece,18
+Shipping Method,Greece  (Weight: 0.60kg),Greece,18
+Shipping Method,Greece  (Βάρος: 3.10kg),Greece,17
+Shipping Method,Greece  (Βάρος: 2.80kg),Greece,17
+Shipping Method,Greece  (Weight: 0.10kg),Greece,17
+Shipping Method,Greece  (Βάρος: 5.50kg),Greece,16
+Shipping Method,ΑCS Courier  (Weight: 2.00kg),ACS Courier,16
+Shipping Method,Ελλάδα  (Βάρος: 0.10kg),Greece,16
+Shipping Method,Greece  (Βάρος: 3.30kg),Greece,15
+Shipping Method,Greece  (Weight: 5.00kg),Greece,15
+Shipping Method,Greece  (Weight: 4.00kg),Greece,15
+Shipping Method,Ελλάδα  (Βάρος: 0.70kg),Greece,15
+Shipping Method,EΛΤΑ Courier  (Βάρος: 1.30kg),ELTA Courier,15
+Shipping Method,Ελλάδα  (Βάρος: 4.50kg),Greece,14
+Shipping Method,Παραλαβή από το κατάστημα,Pickup From Store,14
+Shipping Method,,Unknown,14
+Shipping Method,ΑCS Courier  (Βάρος: 0.60kg),ACS Courier,13
+Shipping Method,ΑCS Courier  (Βάρος: 0.80kg),ACS Courier,13
+Shipping Method,ΑCS Courier  (Βάρος: 1.30kg),ACS Courier,13
+Shipping Method,ΑCS Courier  (Βάρος: 0.30kg),ACS Courier,12
+Shipping Method,Greece  (Βάρος: 4.40kg),Greece,12
+Shipping Method,Greece  (Βάρος: 2.70kg),Greece,12
+Shipping Method,Greece  (Βάρος: 2.40kg),Greece,12
+Shipping Method,Greece  (Βάρος: 1.90kg),Greece,10
+Shipping Method,Greece  (Βάρος: 2.60kg),Greece,10
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.60kg),ELTA Courier,10
+Shipping Method,Greece  (Weight: 0.80kg),Greece,10
+Shipping Method,ΑCS Courier  (Βάρος: 7.00kg),ACS Courier,9
+Shipping Method,ΑCS Courier  (Βάρος: 0.10kg),ACS Courier,9
+Shipping Method,Ελλάδα  (Βάρος: 4.40kg),Greece,9
+Shipping Method,Greece  (Weight: 0.40kg),Greece,9
+Shipping Method,Ελλάδα  (Βάρος: 6.50kg),Greece,9
+Shipping Method,Ελλάδα  (Βάρος: 2.30kg),Greece,9
+Shipping Method,Greece  (Βάρος: 3.20kg),Greece,9
+Shipping Method,EΛΤΑ Courier  (Βάρος: 5.00kg),ELTA Courier,9
+Shipping Method,Greece  (Βάρος: 0.75kg),Greece,9
+Shipping Method,Ελλάδα  (Βάρος: 9.00kg),Greece,8
+Shipping Method,EΛΤΑ Courier  (Βάρος: 4.00kg),ELTA Courier,8
+Shipping Method,ΑCS Courier  (Βάρος: 2.60kg),ACS Courier,7
+Shipping Method,EΛΤΑ Courier  (Βάρος: 8.00kg),ELTA Courier,7
+Shipping Method,Cyprus  (Weight: 0.00kg),Cyprus,7
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.40kg),ELTA Courier,7
+Shipping Method,Greece  (Weight: 1.20kg),Greece,7
+Shipping Method,ΑCS Courier  (Βάρος: 5.00kg),ACS Courier,7
+Shipping Method,Greece  (Weight: 7.00kg),Greece,7
+Shipping Method,EΛΤΑ Courier  (Βάρος: 6.30kg),ELTA Courier,6
+Shipping Method,Greece  (Weight: 1.40kg),Greece,6
+Shipping Method,ΑCS Courier  (Βάρος: 0.70kg),ACS Courier,6
+Shipping Method,Greece  (Weight: 1.10kg),Greece,6
+Shipping Method,ΑCS Courier  (Βάρος: 13.00kg),ACS Courier,6
+Shipping Method,EΛΤΑ Courier  (Βάρος: 6.00kg),ELTA Courier,6
+Shipping Method,Ελλάδα  (Βάρος: 2.20kg),Greece,6
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.10kg),ELTA Courier,6
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.20kg),ELTA Courier,6
+Shipping Method,Greece  (Βάρος: 1.70kg),Greece,6
+Shipping Method,Ελλάδα  (Βάρος: 0.90kg),Greece,6
+Shipping Method,Greece  (Βάρος: 12.00kg),Greece,6
+Shipping Method,EΛΤΑ Courier  (Βάρος: 3.50kg),ELTA Courier,6
+Shipping Method,Ελλάδα  (Βάρος: 0.40kg),Greece,6
+Shipping Method,Ελλάδα  (Βάρος: 5.50kg),Greece,6
+Shipping Method,Greece  (Βάρος: 13.50kg),Greece,5
+Shipping Method,Ελλάδα  (Βάρος: 2.60kg),Greece,5
+Shipping Method,Ελλάδα  (Βάρος: 1.30kg),Greece,5
+Shipping Method,Greece  (Βάρος: 0.24kg),Greece,5
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.60kg),ELTA Courier,4
+Shipping Method,ΑCS Courier  (Βάρος: 8.00kg),ACS Courier,4
+Shipping Method,Greece  (Βάρος: 6.77kg),Greece,4
+Shipping Method,ΑCS Courier  (Βάρος: 6.50kg),ACS Courier,4
+Shipping Method,ΑCS Courier  (Weight: 3.50kg),ACS Courier,4
+Shipping Method,Cyprus  (Βάρος: 0.00kg),Cyprus,4
+Shipping Method,EΛΤΑ Courier  (Βάρος: 0.30kg),ELTA Courier,4
+Shipping Method,Greece  (Βάρος: 9.50kg),Greece,4
+Shipping Method,EΛΤΑ Courier  (Βάρος: 1.20kg),ELTA Courier,4
+Shipping Method,Greece  (Βάρος: 0.65kg),Greece,4
+Shipping Method,Greece  (Βάρος: 18.50kg),Greece,4
+Shipping Method,Greece  (Βάρος: 0.58kg),Greece,4
+Shipping Method,Greece  (Weight: 4.50kg),Greece,4
+Shipping Method,Greece  (Βάρος: 3.80kg),Greece,4
+Shipping Method,Greece  (Weight: 0.70kg),Greece,3
+Shipping Method,Greece  (Weight: 6.50kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 13.00kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 12.00kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 10.00kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 1.90kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 1.80kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 1.70kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 1.53kg),Greece,3
+Shipping Method,Greece  (Weight: 8.00kg),Greece,3
+Shipping Method,Greece  (Βάρος: 10.50kg),Greece,3
+Shipping Method,Greece  (Weight: 5.50kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 2.10kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 1.03kg),Greece,3
+Shipping Method,Greece  (Βάρος: 11.00kg),Greece,3
+Shipping Method,Greece  (Βάρος: 11.90kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 0.80kg),Greece,3
+Shipping Method,Greece  (Βάρος: 14.20kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 10.00kg),ELTA Courier,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 14.00kg),ELTA Courier,3
+Shipping Method,EΛΤΑ Courier  (Weight: 3.50kg),ELTA Courier,3
+Shipping Method,Ελλάδα  (Βάρος: 2.12kg),Greece,3
+Shipping Method,Greece  (Βάρος: 6.60kg),Greece,3
+Shipping Method,Greece  (Weight: 9.00kg),Greece,3
+Shipping Method,ACS Courier (Κύπρος)  (Βάρος: 1.00kg),ACS Courier (Cyprus),3
+Shipping Method,Greece  (Βάρος: 0.86kg),Greece,3
+Shipping Method,Cyprus  (Weight: 1.00kg),Cyprus,3
+Shipping Method,Greece  (Βάρος: 0.25kg),Greece,3
+Shipping Method,Cyprus  (Weight: 2.50kg),Cyprus,3
+Shipping Method,Greece  (Βάρος: 0.17kg),Greece,3
+Shipping Method,Cyprus  (Weight: 3.00kg),Cyprus,3
+Shipping Method,Cyprus  (Weight: 3.70kg),Cyprus,3
+Shipping Method,Greece  (Βάρος: 0.07kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 4.30kg),Greece,3
+Shipping Method,Greece  (Βάρος: 1.25kg),Greece,3
+Shipping Method,Cyprus  (Βάρος: 2.70kg),Cyprus,3
+Shipping Method,Ελλάδα  (Βάρος: 3.12kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 3.10kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Weight: 1.30kg),ELTA Courier,3
+Shipping Method,Ελλάδα  (Βάρος: 2.70kg),Greece,3
+Shipping Method,Greece  (Βάρος: 0.06kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Weight: 2.00kg),ELTA Courier,3
+Shipping Method,Greece  (Βάρος: 1.32kg),Greece,3
+Shipping Method,Greece  (Βάρος: 18.40kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.05kg),ELTA Courier,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 2.10kg),ELTA Courier,3
+Shipping Method,Greece  (Weight: 1.90kg),Greece,3
+Shipping Method,Greece  (Βάρος: 3.40kg),Greece,3
+Shipping Method,Greece  (Βάρος: 3.60kg),Greece,3
+Shipping Method,Greece  (Βάρος: 3.70kg),Greece,3
+Shipping Method,ΑCS Courier  (Βάρος: 0.05kg),ACS Courier,3
+Shipping Method,Greece  (Weight: 1.30kg),Greece,3
+Shipping Method,Greece  (Βάρος: 4.05kg),Greece,3
+Shipping Method,ΑCS Courier  (Weight: 2.80kg),ACS Courier,3
+Shipping Method,ΑCS Courier  (Weight: 2.50kg),ACS Courier,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 7.00kg),ELTA Courier,3
+Shipping Method,ΑCS Courier  (Weight: 1.50kg),ACS Courier,3
+Shipping Method,Greece  (Βάρος: 4.20kg),Greece,3
+Shipping Method,Greece  (Weight: 0.03kg),Greece,3
+Shipping Method,Greece  (Βάρος: 5.30kg),Greece,3
+Shipping Method,Greece  (Weight: 0.05kg),Greece,3
+Shipping Method,Greece  (Βάρος: 8.80kg),Greece,3
+Shipping Method,Greece  (Βάρος: 8.50kg),Greece,3
+Shipping Method,Greece  (Weight: 0.90kg),Greece,3
+Shipping Method,Greece  (Weight: 0.58kg),Greece,3
+Shipping Method,Greece  (Βάρος: 6.30kg),Greece,3
+Shipping Method,Greece  (Weight: 1.65kg),Greece,3
+Shipping Method,Greece  (Βάρος: 3.35kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 4.50kg),ELTA Courier,3
+Shipping Method,Greece  (Weight: 2.30kg),Greece,3
+Shipping Method,Ελλάδα  (Βάρος: 0.05kg),Greece,3
+Shipping Method,Greece  (Βάρος: 19.00kg),Greece,3
+Shipping Method,ΑCS Courier  (Βάρος: 7.50kg),ACS Courier,3
+Shipping Method,Greece  (Weight: 3.20kg),Greece,3
+Shipping Method,Greece  (Weight: 2.70kg),Greece,3
+Shipping Method,ΑCS Courier  (Βάρος: 6.00kg),ACS Courier,3
+Shipping Method,Greece  (Weight: 2.60kg),Greece,3
+Shipping Method,ΑCS Courier  (Βάρος: 4.50kg),ACS Courier,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 3.10kg),ELTA Courier,3
+Shipping Method,Greece  (Weight: 12.00kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 3.30kg),ELTA Courier,3
+Shipping Method,ΑCS Courier  (Βάρος: 21.00kg),ACS Courier,3
+Shipping Method,Greece  (Βάρος: 2.75kg),Greece,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 3.70kg),ELTA Courier,3
+Shipping Method,Greece  (Weight: 2.10kg),Greece,3
+Shipping Method,Greece  (Βάρος: 2.90kg),Greece,3
+Shipping Method,ΑCS Courier  (Βάρος: 1.60kg),ACS Courier,3
+Shipping Method,EΛΤΑ Courier  (Βάρος: 4.10kg),ELTA Courier,3
+Shipping Method,Σταθερή Χρέωση Αποστολής,Standard Shipping,3
+Shipping Method,Ελλάδα  (Βάρος: 3.30kg),Greece,2
+Shipping Method,Ελλάδα  (Βάρος: 5.80kg),Greece,2
+Shipping Method,Ελλάδα  (Βάρος: 2.75kg),Greece,2
+Shipping Method,Ελλάδα  (Βάρος: 7.50kg),Greece,2
+Shipping Method,ΑCS Courier  (Βάρος: 9.00kg),ACS Courier,2
+Shipping Method,EΛΤΑ Courier  (Βάρος: 16.00kg),ELTA Courier,1
